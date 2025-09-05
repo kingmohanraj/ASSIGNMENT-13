@@ -1,5 +1,5 @@
 import React from 'react';
-import './App.css'; // Or your main CSS file
+import './App.css';
 import ProductCatalog from './Components/ProductCatalog';
 
 function App() {
